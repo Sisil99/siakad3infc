@@ -92,8 +92,8 @@ error_reporting(0);              // aktifkan sementara saat debugging
                     header("Location:admin/");
                 }elseif($_SESSION['level']=="dosen"){
                     header("Location:Dosen/");
-                }elseif($_SESSION['level']=="mahasiswa"){
-                    header("Location:mahasiswa/"); 
+                }elseif($_SESSION['level']=="mhs"){
+                    header("Location:Mahasiswa/"); 
                 }
           }else{
               echo"<div class='alert alert-danger alert-dismissible'>Username atau Password Salah!</div>";
