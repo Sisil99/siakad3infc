@@ -73,8 +73,8 @@ $data = $db->query($sql);
                   <select name="category" class="form-select w-auto">
                     <option value="nidn" <?= $category=="nidn"?"selected":""; ?>>NIDN</option>
                     <option value="nama" <?= $category=="nama"?"selected":""; ?>>Nama</option>
-                    <option value="gender" <?= $category=="gender"?"selected":""; ?>>Jenis Kelamin</option>
                     <option value="prodi" <?= $category=="prodi"?"selected":""; ?>>Prodi</option>
+                    <option value="gender" <?= $category=="gender"?"selected":""; ?>>Jenis Kelamin</option>
                   </select>
                   <input type="submit" name="cari" value="Search" class="btn btn-primary">
                 </form>
@@ -106,8 +106,8 @@ $data = $db->query($sql);
                       <th>No</th>
                       <th>NIDN</th>
                       <th>Nama</th>
-                      <th>Jenis Kelamin</th>
                       <th>Prodi</th>
+                      <th>Jenis Kelamin</th>
                       <th>Alamat</th>
                       <th style="text-align:center;">Opsi</th>
                     </tr>
