@@ -5,7 +5,7 @@
           <a href="../assets/index.html" class="brand-link">
             <!--begin::Brand Image-->
             <img
-              src="../assets/img/logouin.jpg"
+              src="/assets/img/LOGO-UIN(1).png"
               alt="logouin"
               class="brand-image opacity-75 shadow"
             />

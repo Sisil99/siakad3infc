@@ -1,4 +1,4 @@
-<aside class="app-sidebar bg-primary shadow" data-bs-theme="dark">
+<aside class="app-sidebar bg-warning shadow" data-bs-theme="dark">
         <!--begin::Sidebar Brand-->
         <div class="sidebar-brand">
           <!--begin::Brand Link-->
@@ -11,7 +11,7 @@
             />
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">SIAKAD UIN SAIZU</span>
+            <span class="brand-text fw-light">SIAAD UIN SAIZU</span>
             <!--end::Brand Text-->
           </a>
           <!--end::Brand Link-->

@@ -272,7 +272,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="admin"){
       </nav>
       <!--end::Header-->
       <!--begin::Sidebar-->
-      <aside class="app-sidebar bg-primary shadow" data-bs-theme="dark">
+      <aside class="app-sidebar bg-success shadow" data-bs-theme="dark">
         <!--begin::Sidebar Brand-->
         <div class="sidebar-brand">
           <!--begin::Brand Link-->
@@ -285,7 +285,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="admin"){
             />
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">SIAKAD UIN SAIZU</span>
+            <span class="brand-text fw-light">SIAKAD</span>
             <!--end::Brand Text-->
           </a>
           <!--end::Brand Link-->

@@ -285,7 +285,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="mhs"){
             />
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">SIAKAD UIN SAIZU</span>
+            <span class="brand-text fw-light">SIAKAD</span>
             <!--end::Brand Text-->
           </a>
           <!--end::Brand Link-->
@@ -308,12 +308,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="mhs"){
                   <p>Beranda</p>
                 </a>
               </li>
-              <li class="nav-item">
-                <a href="./?p=dosen" class="nav-link">
-                  <i class="nav-icon bi bi-circle-fill"></i>
-                  <p>Dosen</p>
-                </a>
-              </li>
+             
               <li class="nav-item">
                 <a href="./?p=mahasiswa" class="nav-link">
                   <i class="nav-icon bi bi-circle-fill"></i>
@@ -326,34 +321,6 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="mhs"){
                 <p>Ganti Password</p>
                </a>
               </li>
-              <li class="nav-item">
-                  <a href="#" class="nav-link">
-                  <i class="nav-icon bi bi-record-circle-fill"></i>
-                  <p>
-                        pegawai 
-                        <i class="nav-arrow bi bi-chevron-right"></i>
-                      </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                    </ul>
                   
             <!--end::Sidebar Menu-->
           </nav>

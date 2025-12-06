@@ -11,6 +11,7 @@ switch($p){
     case 'tambah-mahasiswa';require_once "tambah-mahasiswa.php";break;
 
     case 'pegawai':require_once "pegawai.php";break;
+    case 'dashboard' : require_once "dashboard.php"; break;
 
     case 'edit-dosen' ; require_once "edit-dosen.php";break;
     case 'detail-dosen';require_once "detail-dosen.php";break;

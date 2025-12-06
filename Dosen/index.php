@@ -8,7 +8,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
 }
 ?>
 
-<!doctype html>
+<!doctype html> 
 <html lang="en">
   <!--begin::Head-->
   <head>
@@ -108,7 +108,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
                   <div class="d-flex">
                     <div class="flex-shrink-0">
                       <img
-                        src="../assets/img/user1-128x128.jpg"
+                        src="logouin.jpeg"
                         alt="User Avatar"
                         class="img-size-50 rounded-circle me-3"
                       />
@@ -134,7 +134,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
                   <div class="d-flex">
                     <div class="flex-shrink-0">
                       <img
-                        src="../assets/img/user8-128x128.jpg"
+                        src="#"
                         alt="User Avatar"
                         class="img-size-50 rounded-circle me-3"
                       />
@@ -272,7 +272,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
       </nav>
       <!--end::Header-->
       <!--begin::Sidebar-->
-      <aside class="app-sidebar bg-primary shadow" data-bs-theme="dark">
+      <aside class="app-sidebar bg-dark shadow" data-bs-theme="dark">
         <!--begin::Sidebar Brand-->
         <div class="sidebar-brand">
           <!--begin::Brand Link-->
@@ -285,7 +285,7 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
             />
             <!--end::Brand Image-->
             <!--begin::Brand Text-->
-            <span class="brand-text fw-light">SIAKAD UIN SAIZU</span>
+            <span class="brand-text fw-light">SIAKAD</span>
             <!--end::Brand Text-->
           </a>
           <!--end::Brand Link-->
@@ -302,60 +302,28 @@ if($_SESSION['isLogin']!=true or $_SESSION['level']!="dosen"){
               data-accordion="false"
             >
               <li class="nav-header">MENU UTAMA</li>
+
               <li class="nav-item">
                 <a href="./?p=dashboard.php" class="nav-link">
                   <i class="nav-icon bi bi-circle-fill"></i>
                   <p>Beranda</p>
                 </a>
               </li>
+
               <li class="nav-item">
                 <a href="./?p=dosen" class="nav-link">
                   <i class="nav-icon bi bi-circle-fill"></i>
                   <p>Dosen</p>
                 </a>
               </li>
-              <li class="nav-item">
-                <a href="./?p=mahasiswa" class="nav-link">
-                  <i class="nav-icon bi bi-circle-fill"></i>
-                  <p>Mahasiswa</p>
-                </a>
-              </li>
+
               <li class="nav-item">
                 <a href="./?p=gantipwd" class="nav-link">
                   <i class="nav-icon bi bi-circle-fill"></i>
                 <p>Ganti Password</p>
                </a>
               </li>
-              <li class="nav-item">
-                  <a href="#" class="nav-link">
-                  <i class="nav-icon bi bi-record-circle-fill"></i>
-                  <p>
-                        pegawai 
-                        <i class="nav-arrow bi bi-chevron-right"></i>
-                      </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                      <li class="nav-item">
-                        <a href="#" class="nav-link">
-                          <i class="nav-icon bi bi-record-circle-fill"></i>
-                          <p>LEVEL</p>
-                        </a>
-                      </li>
-                    </ul>
-                  
-            <!--end::Sidebar Menu-->
+             <!--end::Sidebar Menu-->
           </nav>
         </div>
         <!--end::Sidebar Wrapper-->
